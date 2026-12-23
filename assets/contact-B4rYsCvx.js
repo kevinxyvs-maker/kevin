@@ -1,0 +1,1 @@
+var e=[{id:`email`,label:`Email`,url:``},{id:`github`,label:`GitHub`,url:``},{id:`linkedin`,label:`LinkedIn`,url:``},{id:`whatsapp`,label:`WhatsApp`,url:``},{id:`facebook`,label:`Facebook`,url:``}];export{e as t};

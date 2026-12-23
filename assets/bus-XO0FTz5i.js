@@ -1,0 +1,1 @@
+var e={layer:-1,jet:-1,focus:``,explode:null,dragX:0,dragY:0,matter:{shape:`disk`,size:1.2,a:`#ff653d`,b:`#8be9fd`,swirl:1},reset(){this.layer=-1,this.jet=-1,this.focus=``,this.explode=null,this.dragX=0,this.dragY=0}};export{e as t};
